@@ -133,6 +133,7 @@
     transmission_4-qt
     hashcat
     qemu
+    (pkgs.writeShellScriptBin "current-nixos-generation" "readlink /nix/var/nix/profiles/system | cut -d- -f2")
   ];
 
   console = {
