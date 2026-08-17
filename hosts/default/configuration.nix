@@ -14,8 +14,9 @@
     ./graphics.nix
     ./idevice.nix
     # ./phone-as-webcam.nix
-    # ./virtualization.nix
+    ./virtualization.nix
     ./ydotool.nix
+    ./pwn.nix
     inputs.home-manager.nixosModules.home-manager
     inputs.nix-index-database.nixosModules.nix-index
     inputs.stylix.nixosModules.stylix
