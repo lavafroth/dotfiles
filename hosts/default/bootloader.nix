@@ -16,6 +16,7 @@
       };
       efi.canTouchEfiVariables = true;
     };
+    kernel.sysctl = { "vm.overcommit_memory" = 2; };
     initrd.systemd.enable = true;
   };
 }
