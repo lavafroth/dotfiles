@@ -14,6 +14,8 @@
   ];
 
   environment.plasma6.excludePackages = with pkgs; [
+    flatpak
+    kdePackages.oxygen
     kdePackages.oxygen-icons
     kdePackages.kate
     kdePackages.plasma-workspace-wallpapers
