@@ -9,7 +9,7 @@ NixOS configuration files personalized for my daily driver and home server.
 - Run the following
 
 ```sh
-sudo nixos-rebuild switch --flake github:lavafroth/dotfiles#cafe-nosecureboot
+run0 nixos-rebuild switch --flake github:lavafroth/dotfiles#cafe-nosecureboot
 ```
 
 ### Secureboot
@@ -22,7 +22,13 @@ sudo nixos-rebuild switch --flake github:lavafroth/dotfiles#cafe-nosecureboot
 - Run the following to rebuild the system from now on
 
 ```sh
-sudo nixos-rebuild switch --flake github:lavafroth/dotfiles#cafe
+run0 nixos-rebuild switch --flake github:lavafroth/dotfiles#cafe
+```
+
+### Rollback
+
+```sh
+run0 nixos-rebuild boot --rollback --flake .#cafe
 ```
 
 ### Running blender with CUDA
@@ -38,6 +44,6 @@ nix run --impure github:guibou/nixGL -- nix run blender-bin
 - Rebuild with this flake
 
 ```sh
-sudo nixos-rebuild switch --flake github:lavafroth/dotfiles#rahu
+run0 nixos-rebuild switch --flake github:lavafroth/dotfiles#rahu
 ```
 
