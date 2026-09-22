@@ -4,7 +4,7 @@
     kdePackages.kdenlive
     audacity
     blender
-    inkscape
+    # inkscape
     godot
     krita
     libresprite
