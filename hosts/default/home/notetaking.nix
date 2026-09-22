@@ -5,6 +5,5 @@
     typst
     iwe
     rnote
-    drawy
   ];
 }
