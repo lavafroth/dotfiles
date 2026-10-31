@@ -29,6 +29,6 @@
     kdePackages.discover
   ];
 
-  environment.variables.QT_LOGGING_RULES = "kwin_*.debug=true";
+  # environment.variables.QT_LOGGING_RULES = "kwin_*.debug=true";
   programs.kdeconnect.enable = true;
 }
