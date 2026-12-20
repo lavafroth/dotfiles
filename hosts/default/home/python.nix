@@ -36,7 +36,10 @@
           postPatch = ''
             substituteInPlace pyproject.toml \
               --replace-fail "uv_build>=0.11.13,<0.12.0" "uv_build"
-          '';})
+          '';
+        })
+
+
       ]
     ))
 
