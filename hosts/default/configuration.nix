@@ -20,7 +20,6 @@
     inputs.home-manager.nixosModules.home-manager
     inputs.nix-index-database.nixosModules.nix-index
     inputs.stylix.nixosModules.stylix
-    inputs.nix-ld.nixosModules.nix-ld # TODO: Restore binary isolation
   ];
 
   boot.extraModprobeConfig = ''
@@ -93,9 +92,10 @@
   };
 
   programs.fish.enable = true;
-  programs.nix-ld.dev.enable = true;
+  programs.nix-ld.enable = true;
   programs.nix-ld.libraries = [
     pkgs.stdenv.cc.cc.lib
+    pkgs.zlib
   ];
 
   # Enable nix-command for search and flakes
