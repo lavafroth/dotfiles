@@ -15,6 +15,7 @@
     rustscan
     sqlmap
     s3scanner
+    wifite2
     (writeShellScriptBin "monitor" ''
       INTERFACE="$1"
       MODE="managed"
