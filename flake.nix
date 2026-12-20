@@ -17,7 +17,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    lollipop.url = "github:lavafroth/lollipop";
+    stickyring.url = "github:lavafroth/stickyring";
 
     stylix = {
       url = "github:nix-community/stylix";
@@ -39,7 +39,7 @@
       lanzaboote,
       sops-nix,
       nix-on-droid,
-      lollipop,
+      stickyring,
       ...
     }@inputs:
 
@@ -47,7 +47,7 @@
       cafeModules = [
         ./hosts/default/configuration.nix
         ./hosts/default/stylix.nix
-        lollipop.nixosModules.default
+        stickyring.nixosModules.default
       ];
 
       secureBootModules = [
