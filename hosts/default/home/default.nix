@@ -15,7 +15,6 @@
     ./helix.nix
     ./nixlang.nix
     ./notetaking.nix
-    ./python.nix
     ./rust.nix
     ./shell.nix
     ./creative-suite.nix

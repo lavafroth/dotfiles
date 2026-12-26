@@ -111,6 +111,7 @@
   environment.systemPackages = with pkgs; [
     bat
     git
+    uv
     helix
     iw
     macchanger
