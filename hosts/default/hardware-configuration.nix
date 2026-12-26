@@ -14,27 +14,19 @@
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/a6ba5c7b-220d-40ff-a719-634ef5b958e5";
+    { device = "/dev/mapper/luks-bf718b7e-a286-4365-a382-7b4d5a857deb";
       fsType = "f2fs";
     };
 
-  boot.initrd.luks.devices."luks-37dbb353-1315-4317-8895-b34284160671".device = "/dev/disk/by-uuid/37dbb353-1315-4317-8895-b34284160671";
+  boot.initrd.luks.devices."luks-bf718b7e-a286-4365-a382-7b4d5a857deb".device = "/dev/disk/by-uuid/bf718b7e-a286-4365-a382-7b4d5a857deb";
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/CB6B-E61C";
+    { device = "/dev/disk/by-uuid/13C9-9A8B";
       fsType = "vfat";
       options = [ "fmask=0077" "dmask=0077" ];
     };
 
   swapDevices = [ ];
-
-  # Enables DHCP on each ethernet and wireless interface. In case of scripted networking
-  # (the default) this is the recommended approach. When using systemd-networkd it's
-  # still possible to use this option, but it's recommended to use it in conjunction
-  # with explicit per-interface declarations with `networking.interfaces.<interface>.useDHCP`.
-  networking.useDHCP = lib.mkDefault true;
-  # networking.interfaces.enp3s0.useDHCP = lib.mkDefault true;
-  # networking.interfaces.wlo1.useDHCP = lib.mkDefault true;
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.intel.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
