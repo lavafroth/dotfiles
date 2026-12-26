@@ -63,8 +63,6 @@
       pulse.enable = true;
     };
 
-    # X11
-    xserver.enable = false;
     displayManager.autoLogin = {
       enable = true;
       user = "h";
