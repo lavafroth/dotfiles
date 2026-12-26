@@ -45,7 +45,6 @@
 
   home.packages = with pkgs; [
     # fs tools
-    yazi
     file
     fd
     ouch
