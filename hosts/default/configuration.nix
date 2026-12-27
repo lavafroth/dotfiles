@@ -125,6 +125,7 @@
     wl-clipboard
     transmission_4-qt
     qemu
+    mosh
     (pkgs.writeShellScriptBin "current-nixos-generation" "readlink /nix/var/nix/profiles/system | cut -d- -f2")
   ];
 
