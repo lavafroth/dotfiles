@@ -11,8 +11,8 @@
     newgrp.setuid = lib.mkForce false;
     newgidmap.setuid = lib.mkForce false;
     mount.setuid = lib.mkForce false;
-    fusermount3.setuid = lib.mkForce false;
-    fusermount.setuid = lib.mkForce false;
+    #fusermount3.setuid = lib.mkForce false;
+    #fusermount.setuid = lib.mkForce false;
     chsh.setuid = lib.mkForce false;
   };
 }
