@@ -3,6 +3,7 @@
   home.packages = with pkgs; [
     keepassxc
     kdePackages.kde-gtk-config
+    kwin-script-geometry-change
     kdePackages.kclock
     kdePackages.karousel
     notify-desktop
