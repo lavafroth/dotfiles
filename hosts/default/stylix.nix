@@ -13,7 +13,7 @@
     };
 
     serif = {
-      package = pkgs.callPackage ./space-grotesk.nix { };
+      package = pkgs.space-grotesk;
       name = "Space Grotesk";
     };
     sansSerif = serif;
