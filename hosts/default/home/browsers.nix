@@ -2,7 +2,7 @@
 {
   home.packages = with pkgs; [
     arti
-    brave
+    librewolf-bin
     ungoogled-chromium
   ];
 }
