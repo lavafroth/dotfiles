@@ -78,7 +78,7 @@
       "${config.home.homeDirectory}/.cargo/bin"
     ];
 
-    stateVersion = "26.05";
+    stateVersion = "27.05";
 
     packages = with pkgs; [
       kiwix
