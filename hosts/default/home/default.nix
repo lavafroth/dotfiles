@@ -116,11 +116,6 @@
       config.global.hide_env_diff = true;
     };
 
-    zoxide = {
-      enable = true;
-      enableFishIntegration = true;
-    };
-
     kitty = {
       enable = true;
       settings = {
