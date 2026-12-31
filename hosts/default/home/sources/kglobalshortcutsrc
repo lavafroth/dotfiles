@@ -370,7 +370,7 @@ switch to next activity=none,none,Switch to Next Activity
 switch to previous activity=none,none,Switch to Previous Activity
 toggle do not disturb=none,none,Toggle do not disturb
 
-[services][brave-browser.desktop]
+[services][librewolf.desktop]
 _launch=Meta+2
 
 [services][kitty.desktop]
