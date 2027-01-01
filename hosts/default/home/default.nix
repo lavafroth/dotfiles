@@ -22,6 +22,8 @@
     ./shell-scripts/transcribe.nix
   ];
 
+  services.ssh-agent.enable = true;
+
   xdg.enable = true;
   xdg.userDirs = {
     enable = true;
