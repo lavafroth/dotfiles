@@ -4,10 +4,6 @@ NixOS configuration files personalized for my daily driver and home server.
 
 ## Work Computer
 
-- Install NixOS
-- [Enable flakes](https://nixos.wiki/wiki/Flakes#NixOS)
-- Run the following
-
 ```sh
 run0 nixos-rebuild switch --flake github:lavafroth/dotfiles#cafe-nosecureboot
 ```
@@ -15,7 +11,7 @@ run0 nixos-rebuild switch --flake github:lavafroth/dotfiles#cafe-nosecureboot
 ### Secureboot
 
 - Use the preinstalled `sbctl` command to generate your keys
-- Clear the manufacturer keys and enroll yours as described [here](https://github.com/nix-community/lanzaboote/blob/master/docs/QUICK_START.md).
+- Clear the manufacturer keys and enroll yours as described [here](https://nix-community.github.io/lanzaboote/getting-started/prepare-your-system.html).
 
 > Note: My system did not require enrolling Microsoft keys alongside mine. However, your setup might break if you don't. Research about your device carefully before enrolling keys.
 
